@@ -4,21 +4,21 @@ A simple and interactive **Personally Identifiable Information (PII) Redaction T
 
 ## Project Overview
 
-The PII Redactor helps protect sensitive information by replacing detected personal identifiers with masking characters or predefined redaction labels.
+The PII Redactor is designed to help protect sensitive information by identifying personal identifiers in text and replacing them with masking characters or predefined redaction labels.
 
-Users can enter their own text or choose from predefined sample inputs. They can also select which types of sensitive information they want to hide through sidebar settings.
+Users can enter their own text or choose from predefined sample inputs. They can also select which types of sensitive information they want to hide through customizable sidebar settings.
 
 The application displays the original and redacted text side by side, provides a summary of detected information, and allows users to download the redacted text.
 
-## Features
+## Live Application Features
 
 - **Phone Number Redaction:** Detects 10-digit Indian mobile numbers starting with 6, 7, 8, or 9.
 - **Credit Card Redaction:** Detects exactly 16-digit card numbers.
 - **Email Redaction:** Detects email addresses using regular expressions.
 - **Aadhaar Redaction:** Detects exactly 12-digit Aadhaar numbers.
-- **Custom Input:** Allows users to enter their own text.
+- **Custom Text Input:** Allows users to enter their own text for processing.
 - **Sample Inputs:** Includes two predefined sample texts for testing.
-- **Customizable Settings:** Users can independently enable or disable each PII detection option.
+- **Customizable Settings:** Independently enable or disable each PII detection option.
 - **Side-by-Side Comparison:** Displays original and redacted text together.
 - **Redaction Summary:** Shows the number of detected items for each PII category.
 - **Download Option:** Allows users to download the redacted text as a `.txt` file.
@@ -46,13 +46,13 @@ PII-Redactor/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/amit-0333/pii_redactor_app.py.git
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd PII-Redactor
+cd pii_redactor_app.py
 ```
 
 ### 3. Install Dependencies
@@ -112,9 +112,9 @@ After processing the input, the application displays:
 - Phone number detection is limited to 10-digit numbers starting with 6, 7, 8, or 9.
 - Credit card detection supports exactly 16 consecutive digits.
 - Aadhaar detection supports exactly 12 consecutive digits.
-- Email detection uses a regular expression and may not cover every valid email format.
+- Email detection uses regular expressions and may not cover every valid email format.
 - The application uses pattern-based detection rather than advanced NLP or machine learning.
-- It processes text input and does not currently support direct document or PDF uploads.
+- The application currently supports text input and does not include direct document or PDF uploads.
 
 ## Future Improvements
 
@@ -130,6 +130,7 @@ After processing the input, the application displays:
 **Amit Kumar**
 
 - GitHub: [amit-0333](https://github.com/amit-0333)
+- Repository: [PII Redactor](https://github.com/amit-0333/pii_redactor_app.py/tree/main)
 
 ## License
 
